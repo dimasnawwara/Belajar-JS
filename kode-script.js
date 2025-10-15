@@ -1,0 +1,11 @@
+document.getElementById("demo").style.textAlign = "center";
+document.getElementById("demo").style.color = "black";
+document.getElementById("demo2").style.textAlign = "center";
+document.getElementById("demo2").style.background = "pink";
+document.getElementById("demo3").style.color = "yellow";
+document.getElementById("demo3").style.background = "blue";
+document.getElementById("demo4").style.background = "red";
+document.getElementById("demo4").style.color = "white";
+document.getElementById("demo5").style.textAlign = "right";
+document.getElementById("demo5").style.background = "green";
+document.getElementById("demo5").style.color = "white";
